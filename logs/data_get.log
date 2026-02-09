@@ -1,0 +1,468 @@
+[2026-01-02 13:55:59] SQL 구성 시작
+[2026-01-02 13:55:59] SQL 구성 완료 (length=8798 chars)
+[2026-01-02 13:55:59] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-02 13:55:59] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-02 13:56:20] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-02 13:56:20] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-03 03:00:02] SQL 구성 시작
+[2026-01-03 03:00:02] SQL 구성 완료 (length=8798 chars)
+[2026-01-03 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-03 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-03 03:00:23] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-03 03:00:23] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-04 03:00:02] SQL 구성 시작
+[2026-01-04 03:00:02] SQL 구성 완료 (length=8798 chars)
+[2026-01-04 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-04 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-04 03:00:23] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-04 03:00:24] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-05 03:00:02] SQL 구성 시작
+[2026-01-05 03:00:02] SQL 구성 완료 (length=8798 chars)
+[2026-01-05 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-05 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-05 03:00:23] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-05 03:00:23] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-06 03:00:02] SQL 구성 시작
+[2026-01-06 03:00:02] SQL 구성 완료 (length=8798 chars)
+[2026-01-06 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-06 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-06 03:00:23] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-06 03:00:23] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-07 03:00:02] SQL 구성 시작
+[2026-01-07 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-07 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-07 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-07 03:00:31] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-07 03:00:31] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-08 03:00:02] SQL 구성 시작
+[2026-01-08 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-08 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-08 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-08 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-08 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-09 03:00:02] SQL 구성 시작
+[2026-01-09 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-09 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-09 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-09 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-09 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-10 03:00:03] SQL 구성 시작
+[2026-01-10 03:00:03] SQL 구성 완료 (length=8799 chars)
+[2026-01-10 03:00:03] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-10 03:00:03] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-10 03:00:33] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-10 03:00:33] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-11 03:00:02] SQL 구성 시작
+[2026-01-11 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-11 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-11 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-11 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-11 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-12 03:00:02] SQL 구성 시작
+[2026-01-12 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-12 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-12 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-12 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-12 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-13 03:00:02] SQL 구성 시작
+[2026-01-13 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-13 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-13 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-13 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-13 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-14 03:00:02] SQL 구성 시작
+[2026-01-14 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-14 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-14 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-14 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-14 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-15 03:00:02] SQL 구성 시작
+[2026-01-15 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-15 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-15 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-15 03:00:31] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-15 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-16 03:00:02] SQL 구성 시작
+[2026-01-16 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-16 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-16 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-16 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-16 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-17 03:00:02] SQL 구성 시작
+[2026-01-17 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-17 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-17 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-17 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-17 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-18 03:00:02] SQL 구성 시작
+[2026-01-18 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-18 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-18 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-18 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-18 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-19 03:00:02] SQL 구성 시작
+[2026-01-19 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-19 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-19 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-19 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-19 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-20 03:00:02] SQL 구성 시작
+[2026-01-20 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-20 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-20 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-20 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-20 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-21 03:00:02] SQL 구성 시작
+[2026-01-21 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-21 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-21 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-21 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-21 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-22 03:00:02] SQL 구성 시작
+[2026-01-22 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-22 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-22 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-22 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-22 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-23 03:00:02] SQL 구성 시작
+[2026-01-23 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-23 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-23 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-23 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-23 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-24 03:00:02] SQL 구성 시작
+[2026-01-24 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-24 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-24 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-24 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-24 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-25 03:00:02] SQL 구성 시작
+[2026-01-25 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-25 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-25 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-25 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-25 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-26 03:00:02] SQL 구성 시작
+[2026-01-26 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-26 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-26 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-26 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-26 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-27 03:00:02] SQL 구성 시작
+[2026-01-27 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-27 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-27 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-27 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-27 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-28 03:00:02] SQL 구성 시작
+[2026-01-28 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-28 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-28 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-28 03:00:29] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-28 03:00:29] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-29 03:00:02] SQL 구성 시작
+[2026-01-29 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-29 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-29 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-29 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-29 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-30 03:00:02] SQL 구성 시작
+[2026-01-30 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-01-30 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-30 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-30 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-30 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-01-31 03:00:03] SQL 구성 시작
+[2026-01-31 03:00:03] SQL 구성 완료 (length=8799 chars)
+[2026-01-31 03:00:03] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-01-31 03:00:03] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-01-31 03:00:33] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-01-31 03:00:33] TSV 저장 완료 → .//dog_test.tsv
+[2026-02-01 03:00:02] SQL 구성 시작
+[2026-02-01 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-02-01 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-02-01 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-02-01 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-02-01 03:00:32] TSV 저장 완료 → .//dog_test.tsv
+[2026-02-02 03:00:02] SQL 구성 시작
+[2026-02-02 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-02-02 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-02-02 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-02-02 03:00:32] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-02-02 03:00:33] TSV 저장 완료 → .//dog_test.tsv
+[2026-02-03 03:00:02] SQL 구성 시작
+[2026-02-03 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-02-03 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-02-03 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-02-03 03:00:34] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-02-03 03:00:34] TSV 저장 완료 → .//dog_test.tsv
+[2026-02-04 03:00:02] SQL 구성 시작
+[2026-02-04 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-02-04 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-02-04 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-02-04 03:00:34] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-02-04 03:00:34] TSV 저장 완료 → .//dog_test.tsv
+[2026-02-05 03:00:02] SQL 구성 시작
+[2026-02-05 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-02-05 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-02-05 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-02-05 03:00:34] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-02-05 03:00:34] TSV 저장 완료 → .//dog_test.tsv
+[2026-02-06 03:00:02] SQL 구성 시작
+[2026-02-06 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-02-06 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-02-06 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-02-06 03:00:35] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-02-06 03:00:35] TSV 저장 완료 → .//dog_test.tsv
+[2026-02-07 03:00:02] SQL 구성 시작
+[2026-02-07 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-02-07 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-02-07 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-02-07 03:00:35] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-02-07 03:00:35] TSV 저장 완료 → .//dog_test.tsv
+[2026-02-08 03:00:02] SQL 구성 시작
+[2026-02-08 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-02-08 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-02-08 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-02-08 03:00:34] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-02-08 03:00:34] TSV 저장 완료 → .//dog_test.tsv
+[2026-02-09 03:00:02] SQL 구성 시작
+[2026-02-09 03:00:02] SQL 구성 완료 (length=8799 chars)
+[2026-02-09 03:00:02] 헤더( TSV ) 쓰기 → .//dog_test.tsv.part
+[2026-02-09 03:00:02] mysql → TSV 추출 시작 (host=lyrom.cafe24.com db=lyrom)
+[mysql] mysql: [Warning] Using a password on the command line interface can be insecure.
+[2026-02-09 03:00:35] mysql TSV 추출 완료
+1 64
+2 64
+3 64
+4 64
+5 64
+[2026-02-09 03:00:35] TSV 저장 완료 → .//dog_test.tsv
